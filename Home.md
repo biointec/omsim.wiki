@@ -33,20 +33,20 @@ ecoli_output.label_1.1.bnx containing reads with recognition site CACGAG
 ecoli_output.bed containing the start and end positions on the reference of all generated reads  
 
 Additionally the following terminal output should be generated:  
-../../src/omsim.py example.xml  
-Version: 0.1  
-BNX version: 1.2  
-Circular genome.  
-Minimal molecule length: 20000 bp  
-Average molecule length: 200000.0 bp  
-Minimal coverage: 1x  
-Chimera rate: 1.0%  
-Random seed: 0  
-  
-Indexing sequence: gi|49175990|ref|NC_000913.2|  
-Found 1490 knicks in 4639675bp.  
-Generating reads on 1 chip, estimated coverage: 10776x.  
-Finished processing E. coli.  
+    ../../src/omsim.py example.xml  
+    Version: 0.1  
+    BNX version: 1.2  
+    Circular genome.  
+    Minimal molecule length: 20000 bp  
+    Average molecule length: 200000.0 bp  
+    Minimal coverage: 1x  
+    Chimera rate: 1.0%  
+    Random seed: 0  
+      
+    Indexing sequence: gi|49175990|ref|NC_000913.2|  
+    Found 1490 knicks in 4639675bp.  
+    Generating reads on 1 chip, estimated coverage: 10776x.  
+    Finished processing E. coli.  
 
 Quick start
 ==========
