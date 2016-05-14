@@ -33,6 +33,7 @@ ecoli_output.label_1.1.bnx containing reads with recognition site CACGAG
 ecoli_output.bed containing the start and end positions on the reference of all generated reads  
 
 Additionally the following terminal output should be generated:  
+
     ../../src/omsim.py example.xml  
     Version: 0.1  
     BNX version: 1.2  
