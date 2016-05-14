@@ -23,7 +23,7 @@ At the moment OMSim requires Python 2.7 and numpy. It has been tested on Linux.
 
 Test run
 ========
-A circular test data set has been provided in the test folder. Go to test/ecoli and run:  
+A circular test data set has been provided in the test folder. Navigate to test/ecoli and run:  
 
     python ../../src/omsim.py ecoli.xml  
 
