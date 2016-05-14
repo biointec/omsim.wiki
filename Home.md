@@ -2,7 +2,9 @@
 
 OMSim is a simulation tool for optical map reads of the Irys platform (BioNano Genomics).  
 
-OMSim is currently in development. Future versions are not guaranteed to be backwards compatible with configuration scripts of the current version.
+OMSim is currently in development. Future versions are not guaranteed to be backwards compatible with configuration scripts of the current version.  
+
+This wiki refers to the latest version on the master branch. Any other versions may not be compatible with this wiki.
 
 Input
 =====
@@ -18,7 +20,7 @@ Quick start
 ==========
 To jump right in, make a copy of minimal.xml and replace "genome.fasta" with the location of your input fasta file. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
 
-    python omsim.py minimal.xml
+    python src/omsim.py minimal.xml
 
 The output will be in files omsim_output.label_0.xxx.bnx .
 
