@@ -51,7 +51,7 @@ Additionally the following terminal output should be generated:
 
 Quick start
 ==========
-To jump right in with your own data, edit minimal.xml and replace "genome.fasta" with the location of your input fasta file. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
+To jump right in with your own data, edit minimal.xml and replace "genome.fasta" with the location of your (non-circular) input data in fasta format. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
 
     python src/omsim.py minimal.xml
 
