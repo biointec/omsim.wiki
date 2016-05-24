@@ -35,7 +35,7 @@ ecoli_output.bed containing the start and end positions on the reference of all 
 Additionally the following terminal output should be generated:  
 
     ../../src/omsim.py example.xml  
-    Version: 0.1  
+    Version: v0.1  
     BNX version: 1.2  
     Circular genome.  
     Minimal molecule length: 20000 bp  
@@ -45,8 +45,8 @@ Additionally the following terminal output should be generated:
     Random seed: 0  
       
     Indexing sequence: gi|49175990|ref|NC_000913.2|  
-    Found 1490 knicks in 4639675bp.  
-    Generating reads on 1 chip, estimated coverage: 10776x.  
+    Found 1490 nicks in 4639675bp.  
+    Generating reads on 1 chip, estimated coverage: 9698x.  
     Finished processing E. coli.  
 
 Quick start
