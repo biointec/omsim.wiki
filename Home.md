@@ -19,13 +19,13 @@ The output is a BNX file (per chip) containing the reads. Additionally a BED fil
 
 Dependencies
 ============
-At the moment OMSim requires Python 2.7 and numpy. It has been tested on Linux.
+At the moment OMSim requires Python 2.7 and scipy. It has been tested on Linux. Python 3.5 should also work, no other distributions have been tested.
 
 Test run
 ========
 A circular test data set has been provided in the test folder. Navigate to test/ecoli and run:  
 
-    python ../../src/omsim.py ecoli.xml  
+    python ../../src/omsim/__main__.py example.xml  
 
 This will produces the following files:  
 ecoli_output.label_0.1.bnx containing reads with recognition site GCTCTTC  
@@ -34,8 +34,8 @@ ecoli_output.bed containing the start and end positions on the reference of all 
 
 Additionally the following terminal output should be generated:  
 
-    ../../src/omsim.py example.xml  
-    Version: v0.1  
+    ../../src/omsim/__main__.py example.xml  
+    Version: v0.2  
     BNX version: 1.2  
     Circular genome.  
     Minimal molecule length: 20000 bp  
@@ -53,7 +53,7 @@ Quick start
 ==========
 To jump right in with your own data, edit minimal.xml and replace "genome.fasta" with the location of your (non-circular) input data in fasta format. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
 
-    python src/omsim.py minimal.xml
+    python src/omsim/omsim.py minimal.xml
 
 The output will be in files omsim_output.label_0.xxx.bnx .
 
