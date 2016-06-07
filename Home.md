@@ -19,7 +19,9 @@ The output is a BNX file (per chip) containing the reads. Additionally a BED fil
 
 Dependencies
 ============
-At the moment OMSim requires Python 2.7 and scipy. It has been tested on Linux. Python 3.5 should also work, no other distributions have been tested.
+At the moment OMSim requires Python 2.7 or Python >= 3.5 and scipy. No other distributions have been tested. It has been tested on Linux.  
+To install scipy please follow the [scipy installation instructions](https://www.scipy.org/install.html). It is not required to install numpy with BLAS/LAPACK/ATLAS/MKL.  
+Standalone executables without external dependencies will be included with each release, for multiple platforms.  
 
 Test run
 ========
@@ -53,7 +55,7 @@ Quick start
 ==========
 To jump right in with your own data, edit minimal.xml and replace "genome.fasta" with the location of your (non-circular) input data in fasta format. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
 
-    python src/omsim/omsim.py minimal.xml
+    python src/omsim/__main__.py minimal.xml
 
 The output will be in files omsim_output.label_0.xxx.bnx .
 
