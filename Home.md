@@ -51,11 +51,13 @@ Additionally the following terminal output should be generated:
     Generating reads on 1 chip, estimated coverage: 9698x.  
     Finished processing E. coli.  
 
+A similar example can be found in the directory test/hsapiens, herein the index has already been built for hg38 and simulation can start right away.
+
 Quick start
 ==========
-To jump right in with your own data, edit minimal.xml and replace "genome.fasta" with the location of your (non-circular) input data in fasta format. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
+To jump right in with your own data, edit example/minimal.xml and replace "genome.fasta" with the location of your (non-circular) input data in fasta format. Running OMSim (with the predefined BspQI enzyme) then simply becomes:  
 
-    python src/omsim/__main__.py minimal.xml
+    python omsim/src/omsim/__main__.py example/minimal.xml
 
 The output will be in files omsim_output.label_0.xxx.bnx .
 
