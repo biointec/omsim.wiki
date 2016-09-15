@@ -36,7 +36,7 @@ ecoli_output.bed containing the start and end positions on the reference of all 
 
 Additionally the following terminal output should be generated:  
 
-    ../../src/omsim/__main__.py example.xml  
+    ../../omsim/src/omsim/__main__.py example.xml  
     Version: v0.2  
     BNX version: 1.2  
     Circular genome.  
