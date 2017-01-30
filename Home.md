@@ -27,7 +27,7 @@ Test run
 ========
 A circular test data set has been provided in the test folder. Navigate to test/ecoli and run:  
 
-    python ../../src/omsim/__main__.py example.xml  
+    python ../../omsim/src/omsim/__main__.py example.xml  
 
 This will produces the following files:  
 ecoli_output.label_0.1.bnx containing reads with recognition site GCTCTTC  
