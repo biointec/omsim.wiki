@@ -21,7 +21,7 @@ Dependencies
 ============
 At the moment OMSim requires Python 2.7 and scipy. No other distributions have been tested. It has been tested on Linux.  
 To install scipy please follow the [scipy installation instructions](https://www.scipy.org/install.html). It is not required to install numpy with BLAS/LAPACK/ATLAS/MKL.  
-Standalone executables without external dependencies will be included with each release, for multiple platforms.  
+A GUI binary for 64 bit linux is available in the bin directory.  
 
 Test run
 ========
