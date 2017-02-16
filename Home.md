@@ -2,30 +2,28 @@
 
 OMSim is a simulation tool for optical map reads of the Irys platform (BioNano Genomics).  
 
-Important
-=========
+Preliminary Notes
+=================
 
-OMSim is currently in development. Future versions are not guaranteed to be backwards compatible with configuration scripts of the current version.  
-
-This wiki refers to the latest version on the master branch. Any other versions may not be compatible with this wiki.  
+This wiki refers to the latest version on the master branch. Older versions may not be entirely compatible with this wiki.  
 
 The command line examples in this wiki are based on bash, if you use another command line, other syntax (e.g. for accessing subdirectories) might be required.
 
 Input
 =====
-OMSim takes as input a genome file in fasta format and an XML file specifying the knicking enzymes. Both of these and all other (optional) parameters can be specified in an XML file. Example XML files are provided (example.xml and minimal.xml).  
+OMSim takes as input a genome file in fasta format and an XML file specifying the knicking enzymes. Both of these and all other (optional) parameters can be specified in an XML file. Example XML files are provided in the example and test directories.  
 
-The output is a BNX file (per chip) containing the reads. Additionally a BED file is produced, specifying the origin of the simulated reads.
+The output is a BNX file (per chip) containing the reads.
 
 Dependencies
 ============
-At the moment OMSim requires Python 2.7 and scipy. No other distributions have been tested. It has been tested on Linux.  
+At the moment OMSim requires Python 2.7 and scipy.
 To install scipy please follow the [scipy installation instructions](https://www.scipy.org/install.html). It is not required to install numpy with BLAS/LAPACK/ATLAS/MKL.  
-A GUI binary for 64 bit linux is available in the bin directory.  
+A GUI binary for 64 bit linux is available in the bin directory, the C++ source can be compiled for other platforms, requiring wxWidgets 3.1.  
 
 Test run
 ========
-A circular test data set has been provided in the test folder. Navigate to test/ecoli and run:  
+A test data set has been provided in the test folder. Navigate to test/ecoli and run:  
 
     python ../../omsim/src/omsim/__main__.py example.xml  
 
