@@ -63,3 +63,17 @@ The output will be in files omsim_output.label_0.xxx.bnx .
 Finetuning
 ==========
 Many parameters can be fine tuned. True positive and false negative rates are enzyme dependent and have to be specified in the enzymes file (e.g. enzymes.xml). All other settings can be specified in the main XML file (see example.xml).
+
+Number of molecules
+===================
+The number of molecules that are simulated can be influenced in multiple ways:
+ 1) by specifying the 'chips' and 'scans_per_chip' settings, the final number of molecules will be obtained in a natural manner
+ 2) by specifying the 'min_num_mol' setting, a single chip is generated and scans will be generated on this chip until this minimal number is achieved.
+ 3) by specifying the 'coverage' setting, the required number of chips is estimated and this reduces to case 1.
+ 4) by specifying the 'max_num_mol' setting, the simulation will stop as soon as this number is reached, this applies to all 3 previous scenarios. Note: if 'min_num_mol' is higher than 'max_num_mol', then 'max_num_mol' will be set to 'min_num_mol'.
+
+If unexpected combinations of these settings are provided, then a warning will be given, and priority is given to scenario 1., 2., and 3., while 4. will always apply.
+
+If you want a specific number of molecules, set both 'min_num_mol' and 'max_num_mol' to the desired number.
+
+Note: not all molecules that are simulated will appear in the final output, some will be filtered out due to 'min_mol_len' and 'min_nicks' settings. If you want exactly *n* molecules, then set both 'min_num_mol' and 'max_num_mol' to *n*, and 'min_mol_len' and 'min_nicks' to *0*.
